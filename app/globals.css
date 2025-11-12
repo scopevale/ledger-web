@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b1020;
+  --panel: #11162a;
+  --text: #e7ebf3;
+  --muted: #9aa3b2;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: radial-gradient(40% 60% at 10% 10%, #151a32 0%, #0b1020 60%) no-repeat fixed;
+  color: var(--text);
+}
+
+.card {
+  @apply rounded-2xl p-6 shadow-lg border border-white/5 bg-[color:var(--panel)];
+}
